@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Rosé Aura Clinic — Luxury Aesthetic Experience</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+
+  <style>
+
+    :root{
+      --bg:#FFFCFB;
+      --rose:#E2B4A8;
+      --champagne:#F7EDE2;
+      --taupe:#4A4240;
+      --white:#ffffff;
+      --gold:#D4AF37;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:var(--bg);
+      color:var(--taupe);
+      font-family:'Plus Jakarta Sans',sans-serif;
+      overflow-x:hidden;
+    }
+
+    h1,h2,h3,h4{
+      font-family:'Cormorant Garamond',serif;
+    }
+
+    .glass{
+      background:rgba(255,255,255,0.45);
+      backdrop-filter:blur(18px);
+      border:1px solid rgba(255,255,255,0.4);
+    }
+
+    .soft-shadow{
+      box-shadow:
+      0 10px 40px rgba(226,180,168,0.12),
+      0 4px 12px rgba(0,0,0,0.03);
+    }
+
+    .rose-btn{
+      position:relative;
+      overflow:hidden;
+    }
+
+    .rose-btn::before{
+      content:'';
+      position:absolute;
+      top:0;
+      left:-120%;
+      width:60%;
+      height:100%;
+      background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.55),
+        transparent
+      );
+      transition:.8s;
+    }
+
+    .rose-btn:hover::before{
+      left:130%;
+    }
+
+    .organic-image{
+      border-radius:
+      58% 42% 35% 65% /
+      40% 38% 62% 60%;
+    }
+
+    .service-card{
+      transition:.4s ease;
+      background:#fff;
+    }
+
+    .service-card:hover{
+      transform:translateY(-6px);
+      box-shadow:
+      0 18px 50px rgba(226,180,168,0.16);
+    }
+
+    .testimonial-card{
+      background:rgba(255,255,255,0.88);
+      backdrop-filter:blur(10px);
+    }
+
+    .map-bg{
+      background:
+      linear-gradient(
+        135deg,
+        #f9f0eb,
+        #f4e5dc
+      );
+    }
+
+    .social-hover{
+      transition:.35s;
+    }
+
+    .social-hover:hover{
+      background:var(--rose);
+      color:#fff;
+      transform:translateY(-3px);
+    }
+
+    .hero-gradient{
+      background:
+      radial-gradient(circle at top left,
+      rgba(226,180,168,.18),
+      transparent 45%);
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="fixed top-0 left-0 w-full z-50">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 pt-5">
+
+    <div class="glass rounded-full px-8 py-5 flex items-center justify-between soft-shadow">
+
+      <!-- LOGO -->
+      <div>
+
+        <h1 class="text-2xl md:text-3xl tracking-[0.28em] font-semibold text-[#4A4240]">
+          ROSÉ AURA
+        </h1>
+
+      </div>
+
+      <!-- NAV -->
+      <nav class="hidden lg:flex items-center gap-10 text-sm tracking-[0.14em] uppercase">
+
+        <a href="#services" class="hover:text-[#E2B4A8] transition">
+          Procedimentos
+        </a>
+
+        <a href="#experience" class="hover:text-[#E2B4A8] transition">
+          Experiência
+        </a>
+
+        <a href="#feedbacks" class="hover:text-[#E2B4A8] transition">
+          Feedbacks
+        </a>
+
+        <a href="#contact" class="hover:text-[#E2B4A8] transition">
+          Contato
+        </a>
+
+      </nav>
+
+      <!-- CTA -->
+      <a href="#contact"
+        class="rose-btn bg-[#E2B4A8] text-white px-7 py-4 rounded-full text-sm uppercase tracking-[0.12em] soft-shadow hover:scale-[1.02] transition">
+
+        Descubra a Experiência
+
+      </a>
+
+    </div>
+
+  </div>
+
+</header>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center overflow-hidden hero-gradient">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 pt-36">
+
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+      <!-- LEFT -->
+      <div>
+
+        <span
+          class="uppercase tracking-[0.35em] text-xs text-[#C89B8E]"
+          data-aos="fade-up">
+
+          Luxury Beauty Experience
+
+        </span>
+
+        <h1
+          class="text-6xl md:text-8xl leading-[0.92] mt-8 tracking-[0.08em] text-[#4A4240]"
+          data-aos="fade-up"
+          data-aos-delay="100">
+
+          ELEGÂNCIA
+          <br>
+          EM SUA FORMA
+          MAIS DELICADA.
+
+        </h1>
+
+        <p
+          class="mt-10 text-lg leading-relaxed text-[#6E6562] max-w-xl"
+          data-aos="fade-up"
+          data-aos-delay="200">
+
+          Protocolos sofisticados, ambiente acolhedor e
+          experiências desenhadas para mulheres que valorizam
+          leveza, exclusividade e refinamento.
+
+        </p>
+
+        <div
+          class="flex flex-wrap gap-5 mt-12"
+          data-aos="fade-up"
+          data-aos-delay="300">
+
+          <a href="#services"
+            class="rose-btn bg-[#E2B4A8] text-white px-9 py-5 rounded-full text-sm uppercase tracking-[0.12em] soft-shadow hover:scale-[1.02] transition">
+
+            Conheça os Procedimentos
+
+          </a>
+
+          <a href="#feedbacks"
+            class="border border-[#E2B4A8]/40 px-9 py-5 rounded-full text-sm uppercase tracking-[0.12em] hover:bg-[#F7EDE2] transition">
+
+            Ver Feedbacks
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="relative flex justify-center" data-aos="fade-left">
+
+        <div class="absolute w-[420px] h-[420px] bg-[#F7EDE2] rounded-full blur-3xl opacity-60"></div>
+
+        <img
+          src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1400&auto=format&fit=crop"
+          class="relative z-10 w-full max-w-[520px] h-[680px] object-cover organic-image soft-shadow"
+        />
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-32">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="max-w-3xl mb-20">
+
+      <span class="uppercase tracking-[0.35em] text-xs text-[#C89B8E]">
+        Procedimentos Premium
+      </span>
+
+      <h2 class="text-5xl md:text-6xl mt-6 leading-tight text-[#4A4240]">
+        TECNOLOGIA E SUAVIDADE EM PERFEITO EQUILÍBRIO.
+      </h2>
+
+    </div>
+
+    <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-8">
+
+      <!-- CARD -->
+      <div class="service-card rounded-[32px] p-8 soft-shadow" data-aos="fade-up">
+
+        <div class="w-16 h-16 rounded-2xl bg-[#F7EDE2] flex items-center justify-center mb-8">
+
+          <i class="fa-solid fa-spa text-[#C89B8E] text-2xl"></i>
+
+        </div>
+
+        <h3 class="text-3xl mb-5 text-[#4A4240]">
+          Rosé Face Lift
+        </h3>
+
+        <p class="leading-relaxed text-[#756D69]">
+          Rejuvenescimento sofisticado com definição elegante e natural.
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="service-card rounded-[32px] p-8 soft-shadow" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="w-16 h-16 rounded-2xl bg-[#F7EDE2] flex items-center justify-center mb-8">
+
+          <i class="fa-solid fa-gem text-[#C89B8E] text-2xl"></i>
+
+        </div>
+
+        <h3 class="text-3xl mb-5 text-[#4A4240]">
+          Skin Luxury
+        </h3>
+
+        <p class="leading-relaxed text-[#756D69]">
+          Protocolos tecnológicos para luminosidade intensa e textura refinada.
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="service-card rounded-[32px] p-8 soft-shadow" data-aos="fade-up" data-aos-delay="200">
+
+        <div class="w-16 h-16 rounded-2xl bg-[#F7EDE2] flex items-center justify-center mb-8">
+
+          <i class="fa-solid fa-heart-circle-check text-[#C89B8E] text-2xl"></i>
+
+        </div>
+
+        <h3 class="text-3xl mb-5 text-[#4A4240]">
+          Sculpt Body
+        </h3>
+
+        <p class="leading-relaxed text-[#756D69]">
+          Remodelação corporal com foco em leveza e naturalidade.
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="service-card rounded-[32px] p-8 soft-shadow" data-aos="fade-up" data-aos-delay="300">
+
+        <div class="w-16 h-16 rounded-2xl bg-[#F7EDE2] flex items-center justify-center mb-8">
+
+          <i class="fa-solid fa-wand-magic-sparkles text-[#C89B8E] text-2xl"></i>
+
+        </div>
+
+        <h3 class="text-3xl mb-5 text-[#4A4240]">
+          Glow Therapy
+        </h3>
+
+        <p class="leading-relaxed text-[#756D69]">
+          Tratamentos delicados para revitalização profunda da pele.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="py-32 bg-[#F7EDE2]/45">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+      <!-- IMAGE -->
+      <div class="relative" data-aos="fade-right">
+
+        <div class="absolute -bottom-8 -right-8 w-44 h-44 rounded-full bg-[#E2B4A8]/25 blur-3xl"></div>
+
+        <img
+          src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=1400&auto=format&fit=crop"
+          class="w-full h-[650px] object-cover rounded-[48px] soft-shadow"
+        />
+
+      </div>
+
+      <!-- TEXT -->
+      <div data-aos="fade-left">
+
+        <span class="uppercase tracking-[0.35em] text-xs text-[#C89B8E]">
+          The Experience
+        </span>
+
+        <h2 class="text-5xl md:text-6xl mt-6 leading-tight text-[#4A4240]">
+          UM ESPAÇO PARA SE SENTIR CUIDADA.
+        </h2>
+
+        <p class="mt-10 leading-relaxed text-lg text-[#6F6662]">
+
+          Cada detalhe foi desenhado para transmitir calma,
+          sofisticação e acolhimento. Desde o atendimento privativo
+          até os protocolos personalizados, tudo existe para tornar
+          sua experiência memorável.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FEEDBACKS -->
+<section id="feedbacks" class="py-32">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="text-center max-w-4xl mx-auto mb-20">
+
+      <span class="uppercase tracking-[0.35em] text-xs text-[#C89B8E]">
+        Google Feedbacks
+      </span>
+
+      <h2 class="text-5xl md:text-6xl mt-6 text-[#4A4240]">
+        EXPERIÊNCIAS REAIS E DELICADAMENTE MEMORÁVEIS.
+      </h2>
+
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-8">
+
+      <!-- CARD -->
+      <div class="testimonial-card rounded-[32px] p-10 soft-shadow" data-aos="fade-up">
+
+        <div class="flex items-center gap-4 mb-8">
+
+          <img
+            src="https://randomuser.me/api/portraits/women/44.jpg"
+            class="w-16 h-16 rounded-full object-cover"
+          />
+
+          <div>
+
+            <h4 class="font-semibold text-[#4A4240]">
+              Marina Vasconcellos
+            </h4>
+
+            <span class="text-sm text-[#8B7F7A]">
+              Cliente Verificada
+            </span>
+
+          </div>
+
+        </div>
+
+        <div class="flex gap-1 text-[#D4AF37] mb-6">
+
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <p class="leading-relaxed text-[#6B625E]">
+          “O ambiente é extremamente sofisticado e acolhedor.
+          A experiência inteira transmite leveza e exclusividade.”
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="testimonial-card rounded-[32px] p-10 soft-shadow" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="flex items-center gap-4 mb-8">
+
+          <img
+            src="https://randomuser.me/api/portraits/women/68.jpg"
+            class="w-16 h-16 rounded-full object-cover"
+          />
+
+          <div>
+
+            <h4 class="font-semibold text-[#4A4240]">
+              Juliana Prado
+            </h4>
+
+            <span class="text-sm text-[#8B7F7A]">
+              Cliente Premium
+            </span>
+
+          </div>
+
+        </div>
+
+        <div class="flex gap-1 text-[#D4AF37] mb-6">
+
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <p class="leading-relaxed text-[#6B625E]">
+          “Os resultados ficaram naturais e elegantes.
+          Tudo parece muito exclusivo.”
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="testimonial-card rounded-[32px] p-10 soft-shadow" data-aos="fade-up" data-aos-delay="200">
+
+        <div class="flex items-center gap-4 mb-8">
+
+          <img
+            src="https://randomuser.me/api/portraits/women/32.jpg"
+            class="w-16 h-16 rounded-full object-cover"
+          />
+
+          <div>
+
+            <h4 class="font-semibold text-[#4A4240]">
+              Camila Ferraz
+            </h4>
+
+            <span class="text-sm text-[#8B7F7A]">
+              Cliente Rosé Aura
+            </span>
+
+          </div>
+
+        </div>
+
+        <div class="flex gap-1 text-[#D4AF37] mb-6">
+
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <p class="leading-relaxed text-[#6B625E]">
+          “É uma clínica que transmite cuidado em cada detalhe.
+          Me senti acolhida do início ao fim.”
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="pt-32 pb-10 bg-[#F7EDE2]/35 border-t border-[#E2B4A8]/20">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="grid lg:grid-cols-4 gap-16">
+
+      <!-- BRAND -->
+      <div>
+
+        <h2 class="text-4xl tracking-[0.22em] text-[#4A4240]">
+          ROSÉ AURA
+        </h2>
+
+        <p class="mt-8 leading-relaxed text-[#6F6662]">
+          Clínica premium especializada em estética sofisticada,
+          protocolos personalizados e experiências memoráveis.
+        </p>
+
+      </div>
+
+      <!-- LINKS -->
+      <div>
+
+        <h4 class="uppercase tracking-[0.16em] text-sm mb-8 text-[#4A4240]">
+          Institucional
+        </h4>
+
+        <div class="space-y-5 text-[#6E6562]">
+
+          <a href="#" class="block hover:text-[#C89B8E] transition">
+            Sobre Nós
+          </a>
+
+          <a href="#" class="block hover:text-[#C89B8E] transition">
+            Política de Privacidade
+          </a>
+
+          <a href="#" class="block hover:text-[#C89B8E] transition">
+            Termos de Uso
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- SERVICES -->
+      <div>
+
+        <h4 class="uppercase tracking-[0.16em] text-sm mb-8 text-[#4A4240]">
+          Procedimentos
+        </h4>
+
+        <div class="space-y-5 text-[#6E6562]">
+
+          <a href="#" class="block hover:text-[#C89B8E] transition">
+            Harmonização Facial
+          </a>
+
+          <a href="#" class="block hover:text-[#C89B8E] transition">
+            Laser Premium
+          </a>
+
+          <a href="#" class="block hover:text-[#C89B8E] transition">
+            Sculpt Body
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+
+        <h4 class="uppercase tracking-[0.16em] text-sm mb-8 text-[#4A4240]">
+          Contato
+        </h4>
+
+        <!-- MAP -->
+        <div class="map-bg rounded-[28px] h-[220px] overflow-hidden relative soft-shadow mb-8">
+
+          <div class="absolute inset-0 opacity-25">
+
+            <img
+              src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5ce?q=80&w=1200&auto=format&fit=crop"
+              class="w-full h-full object-cover"
+            />
+
+          </div>
+
+          <div class="relative z-10 h-full flex flex-col items-center justify-center text-center">
+
+            <i class="fa-solid fa-location-dot text-4xl text-[#C89B8E]"></i>
+
+            <p class="mt-5 text-[#5F5552]">
+              Brasília • DF
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- INFO -->
+        <div class="space-y-5 text-[#6E6562]">
+
+          <a href="#" class="flex items-center gap-4 hover:text-[#C89B8E] transition">
+
+            <i class="fa-brands fa-whatsapp text-[#C89B8E]"></i>
+
+            <span>(61) 99999-9999</span>
+
+          </a>
+
+          <div class="flex items-center gap-4">
+
+            <i class="fa-solid fa-envelope text-[#C89B8E]"></i>
+
+            <span>contact@roseaura.com</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="flex justify-center gap-5 mt-24">
+
+      <a href="#"
+        class="social-hover w-14 h-14 rounded-full border border-[#E2B4A8]/30 flex items-center justify-center text-[#C89B8E]">
+
+        <i class="fa-brands fa-instagram"></i>
+
+      </a>
+
+      <a href="#"
+        class="social-hover w-14 h-14 rounded-full border border-[#E2B4A8]/30 flex items-center justify-center text-[#C89B8E]">
+
+        <i class="fa-brands fa-facebook-f"></i>
+
+      </a>
+
+      <a href="#"
+        class="social-hover w-14 h-14 rounded-full border border-[#E2B4A8]/30 flex items-center justify-center text-[#C89B8E]">
+
+        <i class="fa-brands fa-tiktok"></i>
+
+      </a>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="border-t border-[#E2B4A8]/20 mt-20 pt-8 text-center">
+
+      <p class="text-sm uppercase tracking-[0.14em] text-[#8A7F7B]">
+        Projetado por Pedro Paulo | Alta Performance Digital
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+  AOS.init({
+    duration:1000,
+    once:true
+  });
+
+</script>
+
+</body>
+</html>

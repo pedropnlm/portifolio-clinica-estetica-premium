@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>MAJESTY ELITE — Luxury Aesthetic Clinic</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+
+  <style>
+
+    :root{
+      --black:#050505;
+      --obsidian:#121212;
+      --gold:#D4AF37;
+      --light:#C8C8C8;
+      --white:#ffffff;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:var(--black);
+      color:var(--light);
+      font-family:'Montserrat',sans-serif;
+      overflow-x:hidden;
+    }
+
+    h1,h2,h3,h4{
+      font-family:'Cinzel',serif;
+    }
+
+    .gold-text{
+      background:linear-gradient(
+        135deg,
+        #fff5c2 0%,
+        #D4AF37 35%,
+        #f7d56a 60%,
+        #8d6a16 100%
+      );
+
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .gold-border{
+      border:1px solid rgba(212,175,55,.25);
+    }
+
+    .luxury-card{
+      background:rgba(18,18,18,.96);
+      backdrop-filter:blur(12px);
+      transition:.45s ease;
+    }
+
+    .luxury-card:hover{
+      transform:translateY(-5px);
+      box-shadow:
+      0 0 20px rgba(212,175,55,.12),
+      0 0 55px rgba(212,175,55,.08);
+    }
+
+    .hero-overlay{
+      background:
+      linear-gradient(to right,
+      rgba(0,0,0,0.96) 18%,
+      rgba(0,0,0,0.75) 50%,
+      rgba(0,0,0,0.2));
+    }
+
+    .glow-btn{
+      position:relative;
+      overflow:hidden;
+    }
+
+    .glow-btn::before{
+      content:'';
+      position:absolute;
+      top:0;
+      left:-120%;
+      width:60%;
+      height:100%;
+      background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.35),
+        transparent
+      );
+      transition:.8s;
+    }
+
+    .glow-btn:hover::before{
+      left:130%;
+    }
+
+    .gold-icon{
+      background:rgba(212,175,55,.08);
+    }
+
+    .google-badge{
+      background:rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.06);
+    }
+
+    .dark-map{
+      background:
+      linear-gradient(135deg,#101010,#181818);
+    }
+
+    .newsletter-input{
+      background:#0b0b0b;
+      border:1px solid rgba(212,175,55,.18);
+    }
+
+    .social-hover{
+      transition:.35s;
+    }
+
+    .social-hover:hover{
+      background:#D4AF37;
+      color:#000;
+      transform:translateY(-3px);
+    }
+
+    .parallax{
+      transform:translateY(var(--translateY));
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="fixed top-0 left-0 w-full z-50 backdrop-blur-xl bg-black/45 border-b border-[#D4AF37]/10">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="flex items-center justify-between py-5">
+
+      <!-- LOGO -->
+      <div>
+
+        <h1 class="gold-text text-3xl tracking-[0.35em] font-semibold">
+          MAJESTY
+        </h1>
+
+      </div>
+
+      <!-- NAV -->
+      <nav class="hidden lg:flex items-center gap-12 text-sm uppercase tracking-[0.16em]">
+
+        <a href="#services" class="hover:text-[#D4AF37] transition">
+          Procedimentos
+        </a>
+
+        <a href="#about" class="hover:text-[#D4AF37] transition">
+          Estrutura
+        </a>
+
+        <a href="#reviews" class="hover:text-[#D4AF37] transition">
+          Feedbacks
+        </a>
+
+        <a href="#contact" class="hover:text-[#D4AF37] transition">
+          Contato
+        </a>
+
+      </nav>
+
+      <!-- CTA -->
+      <a href="#contact"
+        class="glow-btn gold-border px-7 py-4 rounded-full text-sm uppercase tracking-[0.18em] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-black transition duration-500">
+
+        Agendar Experiência
+
+      </a>
+
+    </div>
+
+  </div>
+
+</header>
+
+<!-- HERO -->
+<section class="relative min-h-screen overflow-hidden flex items-center">
+
+  <!-- BG -->
+  <div class="absolute inset-0">
+
+    <img
+      src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1800&auto=format&fit=crop"
+      class="w-full h-full object-cover opacity-45 parallax"
+      style="--translateY:-8px"
+    />
+
+    <div class="hero-overlay absolute inset-0"></div>
+
+  </div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-32">
+
+    <div class="max-w-4xl">
+
+      <span
+        class="uppercase tracking-[0.35em] text-xs text-[#D4AF37]"
+        data-aos="fade-up">
+
+        Luxury Aesthetic Experience
+
+      </span>
+
+      <h1
+        class="gold-text text-6xl md:text-8xl leading-[0.92] tracking-[0.12em] mt-8"
+        data-aos="fade-up"
+        data-aos-delay="100">
+
+        WHERE BEAUTY BECOMES PRESTIGE.
+
+      </h1>
+
+      <p
+        class="mt-10 text-lg md:text-xl leading-relaxed text-[#B8B8B8] max-w-2xl"
+        data-aos="fade-up"
+        data-aos-delay="200">
+
+        Protocolos exclusivos, tecnologia avançada e experiências
+        desenvolvidas para clientes que buscam sofisticação,
+        discrição e excelência absoluta.
+
+      </p>
+
+      <div
+        class="flex flex-wrap gap-5 mt-12"
+        data-aos="fade-up"
+        data-aos-delay="300">
+
+        <a href="#services"
+          class="glow-btn bg-[#D4AF37] text-black px-9 py-5 rounded-full uppercase tracking-[0.18em] text-sm font-medium hover:scale-[1.02] transition">
+
+          Descubra os Protocolos
+
+        </a>
+
+        <a href="#reviews"
+          class="gold-border px-9 py-5 rounded-full uppercase tracking-[0.18em] text-sm hover:border-[#D4AF37] hover:text-[#D4AF37] transition">
+
+          Ver Experiências
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-32">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="max-w-3xl mb-20">
+
+      <span class="uppercase tracking-[0.35em] text-xs text-[#D4AF37]">
+        Premium Grid
+      </span>
+
+      <h2 class="gold-text text-5xl md:text-6xl mt-7 leading-tight">
+        PROTOCOLOS DESENVOLVIDOS PARA EXCLUSIVIDADE.
+      </h2>
+
+    </div>
+
+    <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-8">
+
+      <!-- CARD -->
+      <div class="luxury-card gold-border rounded-[32px] p-8" data-aos="fade-up">
+
+        <div class="gold-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-8">
+          <i class="fa-solid fa-gem text-[#D4AF37] text-2xl"></i>
+        </div>
+
+        <h3 class="text-2xl text-white mb-5">
+          Majesty Face
+        </h3>
+
+        <p class="leading-relaxed text-[#AAAAAA]">
+          Protocolo facial exclusivo com bioestimulação e refinamento avançado.
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="luxury-card gold-border rounded-[32px] p-8" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="gold-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-8">
+          <i class="fa-solid fa-wand-magic-sparkles text-[#D4AF37] text-2xl"></i>
+        </div>
+
+        <h3 class="text-2xl text-white mb-5">
+          Luxury Skin
+        </h3>
+
+        <p class="leading-relaxed text-[#AAAAAA]">
+          Tecnologia de ponta para revitalização, textura e luminosidade intensa.
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="luxury-card gold-border rounded-[32px] p-8" data-aos="fade-up" data-aos-delay="200">
+
+        <div class="gold-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-8">
+          <i class="fa-solid fa-crown text-[#D4AF37] text-2xl"></i>
+        </div>
+
+        <h3 class="text-2xl text-white mb-5">
+          Sculpt Exclusive
+        </h3>
+
+        <p class="leading-relaxed text-[#AAAAAA]">
+          Remodelação corporal premium com protocolos tecnológicos sofisticados.
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="luxury-card gold-border rounded-[32px] p-8" data-aos="fade-up" data-aos-delay="300">
+
+        <div class="gold-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-8">
+          <i class="fa-solid fa-shield-heart text-[#D4AF37] text-2xl"></i>
+        </div>
+
+        <h3 class="text-2xl text-white mb-5">
+          Recovery Elite
+        </h3>
+
+        <p class="leading-relaxed text-[#AAAAAA]">
+          Recuperação cutânea inteligente com foco em rejuvenescimento natural.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- AUTHORITY BLOCKS -->
+<section id="about" class="py-32 bg-[#090909]">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="grid lg:grid-cols-3 gap-8">
+
+      <!-- BLOCK -->
+      <div class="luxury-card gold-border rounded-[36px] p-10" data-aos="fade-up">
+
+        <div class="gold-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-8">
+
+          <i class="fa-solid fa-microchip text-[#D4AF37] text-2xl"></i>
+
+        </div>
+
+        <h3 class="text-3xl text-white mb-6">
+          Tecnologia de Ponta
+        </h3>
+
+        <p class="leading-relaxed text-[#AFAFAF]">
+          Equipamentos premium e protocolos científicos de alta performance
+          voltados para resultados sofisticados e seguros.
+        </p>
+
+      </div>
+
+      <!-- BLOCK -->
+      <div class="luxury-card gold-border rounded-[36px] p-10" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="gold-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-8">
+
+          <i class="fa-solid fa-user-doctor text-[#D4AF37] text-2xl"></i>
+
+        </div>
+
+        <h3 class="text-3xl text-white mb-6">
+          Equipe Especializada
+        </h3>
+
+        <p class="leading-relaxed text-[#AFAFAF]">
+          Profissionais altamente capacitados em harmonização,
+          rejuvenescimento e protocolos personalizados.
+        </p>
+
+      </div>
+
+      <!-- BLOCK -->
+      <div class="luxury-card gold-border rounded-[36px] p-10" data-aos="fade-up" data-aos-delay="200">
+
+        <div class="gold-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-8">
+
+          <i class="fa-solid fa-hotel text-[#D4AF37] text-2xl"></i>
+
+        </div>
+
+        <h3 class="text-3xl text-white mb-6">
+          Ambiente Exclusivo
+        </h3>
+
+        <p class="leading-relaxed text-[#AFAFAF]">
+          Arquitetura refinada, atendimento privativo e uma atmosfera
+          concebida para experiências premium.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="py-32">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="text-center max-w-4xl mx-auto mb-20">
+
+      <span class="uppercase tracking-[0.35em] text-xs text-[#D4AF37]">
+        Gold Feedbacks
+      </span>
+
+      <h2 class="gold-text text-5xl md:text-6xl mt-7">
+        EXPERIÊNCIAS QUE REFLETEM EXCELÊNCIA.
+      </h2>
+
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-8">
+
+      <!-- REVIEW -->
+      <div class="luxury-card gold-border rounded-[36px] p-10" data-aos="fade-up">
+
+        <div class="google-badge rounded-full px-4 py-2 inline-flex items-center gap-3 mb-8">
+
+          <i class="fa-brands fa-google text-[#D4AF37]"></i>
+
+          <span class="text-xs uppercase tracking-[0.12em]">
+            Verificado pelo Google
+          </span>
+
+        </div>
+
+        <div class="flex gap-1 text-[#D4AF37] text-lg mb-8">
+
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <p class="leading-relaxed text-[#B8B8B8]">
+          “Atendimento impecável, ambiente extremamente sofisticado
+          e resultados muito naturais.”
+        </p>
+
+        <div class="mt-10">
+
+          <h4 class="text-white text-xl">
+            Marina Vasconcellos
+          </h4>
+
+        </div>
+
+      </div>
+
+      <!-- REVIEW -->
+      <div class="luxury-card gold-border rounded-[36px] p-10" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="google-badge rounded-full px-4 py-2 inline-flex items-center gap-3 mb-8">
+
+          <i class="fa-brands fa-google text-[#D4AF37]"></i>
+
+          <span class="text-xs uppercase tracking-[0.12em]">
+            Verificado pelo Google
+          </span>
+
+        </div>
+
+        <div class="flex gap-1 text-[#D4AF37] text-lg mb-8">
+
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <p class="leading-relaxed text-[#B8B8B8]">
+          “Parece um hotel boutique de luxo.
+          Cada detalhe transmite exclusividade.”
+        </p>
+
+        <div class="mt-10">
+
+          <h4 class="text-white text-xl">
+            Juliana Prado
+          </h4>
+
+        </div>
+
+      </div>
+
+      <!-- REVIEW -->
+      <div class="luxury-card gold-border rounded-[36px] p-10" data-aos="fade-up" data-aos-delay="200">
+
+        <div class="google-badge rounded-full px-4 py-2 inline-flex items-center gap-3 mb-8">
+
+          <i class="fa-brands fa-google text-[#D4AF37]"></i>
+
+          <span class="text-xs uppercase tracking-[0.12em]">
+            Verificado pelo Google
+          </span>
+
+        </div>
+
+        <div class="flex gap-1 text-[#D4AF37] text-lg mb-8">
+
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <p class="leading-relaxed text-[#B8B8B8]">
+          “O melhor nível de estética premium que já experimentei.
+          Resultado elegante e refinado.”
+        </p>
+
+        <div class="mt-10">
+
+          <h4 class="text-white text-xl">
+            Camila Ferraz
+          </h4>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="pt-32 pb-10 bg-[#080808] border-t border-[#D4AF37]/10 relative">
+
+  <!-- FLOAT WHATS -->
+  <a href="#"
+    class="fixed bottom-6 right-6 z-50 w-16 h-16 rounded-full bg-[#D4AF37] text-black flex items-center justify-center text-2xl shadow-2xl hover:scale-105 transition">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+  </a>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <!-- NEWSLETTER -->
+    <div class="luxury-card gold-border rounded-[38px] p-10 md:p-14 mb-24">
+
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+        <div>
+
+          <span class="uppercase tracking-[0.35em] text-xs text-[#D4AF37]">
+            Newsletter VIP
+          </span>
+
+          <h2 class="gold-text text-4xl md:text-5xl mt-6 leading-tight">
+            RECEBA EXPERIÊNCIAS E CONVITES EXCLUSIVOS.
+          </h2>
+
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+
+          <input
+            type="email"
+            placeholder="Seu melhor e-mail"
+            class="newsletter-input w-full px-6 py-5 rounded-full outline-none text-white"
+          />
+
+          <button
+            class="glow-btn bg-[#D4AF37] text-black px-8 py-5 rounded-full uppercase tracking-[0.14em] text-sm font-medium">
+
+            Entrar
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FOOTER GRID -->
+    <div class="grid lg:grid-cols-4 gap-16">
+
+      <!-- BRAND -->
+      <div>
+
+        <h2 class="gold-text text-4xl tracking-[0.25em]">
+          MAJESTY
+        </h2>
+
+        <p class="mt-8 leading-relaxed text-[#A8A8A8]">
+          Clínica premium de estética avançada voltada para
+          experiências sofisticadas e resultados refinados.
+        </p>
+
+      </div>
+
+      <!-- LINKS -->
+      <div>
+
+        <h4 class="text-white uppercase tracking-[0.16em] text-sm mb-8">
+          Procedimentos
+        </h4>
+
+        <div class="space-y-5 text-[#A8A8A8]">
+
+          <a href="#" class="block hover:text-[#D4AF37] transition">
+            Harmonização Facial
+          </a>
+
+          <a href="#" class="block hover:text-[#D4AF37] transition">
+            Bioestimulação
+          </a>
+
+          <a href="#" class="block hover:text-[#D4AF37] transition">
+            Laser Premium
+          </a>
+
+          <a href="#" class="block hover:text-[#D4AF37] transition">
+            Sculpt Body
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- INSTITUTIONAL -->
+      <div>
+
+        <h4 class="text-white uppercase tracking-[0.16em] text-sm mb-8">
+          Institucional
+        </h4>
+
+        <div class="space-y-5 text-[#A8A8A8]">
+
+          <a href="#" class="block hover:text-[#D4AF37] transition">
+            Sobre Nós
+          </a>
+
+          <a href="#" class="block hover:text-[#D4AF37] transition">
+            Política de Privacidade
+          </a>
+
+          <a href="#" class="block hover:text-[#D4AF37] transition">
+            Termos de Uso
+          </a>
+
+          <a href="#" class="block hover:text-[#D4AF37] transition">
+            Atendimento VIP
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+
+        <h4 class="text-white uppercase tracking-[0.16em] text-sm mb-8">
+          Contato
+        </h4>
+
+        <!-- MAP -->
+        <div class="dark-map rounded-[28px] overflow-hidden gold-border h-[220px] relative mb-8">
+
+          <div class="absolute inset-0 opacity-30">
+
+            <img
+              src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5ce?q=80&w=1200&auto=format&fit=crop"
+              class="w-full h-full object-cover"
+            />
+
+          </div>
+
+          <div class="relative z-10 h-full flex flex-col items-center justify-center text-center">
+
+            <i class="fa-solid fa-location-dot text-4xl text-[#D4AF37]"></i>
+
+            <p class="mt-5 text-[#D9D9D9]">
+              SHIS QI 15 • Brasília • DF
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div class="space-y-5 text-[#A8A8A8]">
+
+          <div class="flex items-center gap-4">
+            <i class="fa-brands fa-whatsapp text-[#D4AF37]"></i>
+            <span>(61) 99999-9999</span>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <i class="fa-solid fa-envelope text-[#D4AF37]"></i>
+            <span>contact@majestyclinic.com</span>
+          </div>
+
+        </div>
+
+        <!-- HOURS -->
+        <div class="mt-10 overflow-hidden rounded-[24px] gold-border">
+
+          <table class="w-full text-sm">
+
+            <tbody>
+
+              <tr class="border-b border-[#D4AF37]/10">
+                <td class="p-4">Seg — Sex</td>
+                <td class="p-4 text-right">09h • 20h</td>
+              </tr>
+
+              <tr class="border-b border-[#D4AF37]/10">
+                <td class="p-4">Sábado</td>
+                <td class="p-4 text-right">09h • 16h</td>
+              </tr>
+
+              <tr>
+                <td class="p-4">Domingo</td>
+                <td class="p-4 text-right">Fechado</td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="flex justify-center gap-5 mt-24">
+
+      <a href="#"
+        class="social-hover w-14 h-14 rounded-full gold-border flex items-center justify-center text-[#D4AF37]">
+
+        <i class="fa-brands fa-instagram"></i>
+
+      </a>
+
+      <a href="#"
+        class="social-hover w-14 h-14 rounded-full gold-border flex items-center justify-center text-[#D4AF37]">
+
+        <i class="fa-brands fa-facebook-f"></i>
+
+      </a>
+
+      <a href="#"
+        class="social-hover w-14 h-14 rounded-full gold-border flex items-center justify-center text-[#D4AF37]">
+
+        <i class="fa-brands fa-tiktok"></i>
+
+      </a>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="border-t border-[#D4AF37]/10 mt-20 pt-8 text-center">
+
+      <p class="text-sm tracking-[0.14em] uppercase text-[#7E7E7E]">
+        Projetado por Pedro Paulo | Alta Performance Digital
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+  AOS.init({
+    duration:1000,
+    once:true
+  });
+
+  // Parallax
+  window.addEventListener('scroll', () => {
+
+    document.querySelectorAll('.parallax').forEach(el => {
+
+      let speed = window.scrollY * 0.08;
+
+      el.style.transform = `translateY(${speed}px)`;
+
+    });
+
+  });
+
+</script>
+
+</body>
+</html>

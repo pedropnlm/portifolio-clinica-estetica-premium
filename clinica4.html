@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Élégance — Clínica de Estética Premium</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+  <style>
+    :root{
+      --pearl:#F9F6F2;
+      --gold:#D4AF37;
+      --coffee:#3C2F2F;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:var(--pearl);
+      color:var(--coffee);
+      font-family:'Plus Jakarta Sans', sans-serif;
+      overflow-x:hidden;
+    }
+
+    h1,h2,h3,h4{
+      font-family:'Cormorant Garamond', serif;
+    }
+
+    .glass{
+      backdrop-filter: blur(18px);
+      background: rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.15);
+    }
+
+    .nav-scrolled{
+      background: rgba(249,246,242,0.85);
+      box-shadow:0 8px 30px rgba(0,0,0,0.06);
+      backdrop-filter: blur(18px);
+    }
+
+    .hero-overlay{
+      background:
+      linear-gradient(to right, rgba(249,246,242,0.96) 15%, rgba(249,246,242,0.65) 55%, rgba(249,246,242,0.15));
+    }
+
+    .luxury-btn{
+      position:relative;
+      overflow:hidden;
+    }
+
+    .luxury-btn::before{
+      content:"";
+      position:absolute;
+      top:0;
+      left:-120%;
+      width:80%;
+      height:100%;
+      background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.7),
+        transparent
+      );
+      transition:0.9s;
+    }
+
+    .luxury-btn:hover::before{
+      left:140%;
+    }
+
+    .service-card:hover .service-image{
+      transform:scale(1.05);
+      opacity:.88;
+    }
+
+    .service-card:hover .service-content{
+      transform:translateY(-4px);
+    }
+
+    .organic{
+      border-radius: 42% 58% 63% 37% / 37% 39% 61% 63%;
+    }
+
+    .parallax{
+      transform: translateY(var(--translateY));
+    }
+
+    .experience-section{
+      background-image:
+      linear-gradient(rgba(20,20,20,.28), rgba(20,20,20,.28)),
+      url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      background-attachment:fixed;
+    }
+
+    .footer-line{
+      border-color: rgba(60,47,47,0.12);
+    }
+
+    .swiper-pagination-bullet{
+      background: var(--gold)!important;
+      opacity:.4;
+    }
+
+    .swiper-pagination-bullet-active{
+      opacity:1;
+    }
+
+    @media(max-width:768px){
+      .experience-section{
+        background-attachment:scroll;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="glass mt-4 rounded-full px-6 py-4 flex items-center justify-between">
+
+        <div>
+          <h1 class="text-2xl tracking-[0.25em] font-semibold">
+            MAISON
+          </h1>
+        </div>
+
+        <nav class="hidden lg:flex items-center gap-10 text-sm tracking-[0.15em] uppercase">
+          <a href="#services" class="hover:text-[#D4AF37] transition">Serviços</a>
+          <a href="#experience" class="hover:text-[#D4AF37] transition">Experiência</a>
+          <a href="#reviews" class="hover:text-[#D4AF37] transition">Feedbacks</a>
+          <a href="#contact" class="hover:text-[#D4AF37] transition">Contato</a>
+        </nav>
+
+        <a href="#contact"
+          class="luxury-btn border border-[#D4AF37] text-sm tracking-[0.15em] uppercase px-5 py-3 rounded-full hover:bg-[#D4AF37] hover:text-white transition-all duration-500">
+          Descubra
+        </a>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative min-h-screen overflow-hidden flex items-center">
+
+    <div class="absolute inset-0">
+      <img
+        src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=1800&auto=format&fit=crop"
+        class="w-full h-full object-cover"
+      />
+      <div class="hero-overlay absolute inset-0"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 relative z-10 pt-32">
+
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+        <div class="space-y-8">
+
+          <span class="uppercase tracking-[0.35em] text-xs text-[#D4AF37]">
+            Clínica de Estética de Alto Padrão
+          </span>
+
+          <h1 class="text-6xl md:text-7xl lg:text-8xl leading-[0.95] tracking-[0.08em] font-light">
+            A arte da beleza em sua forma mais exclusiva.
+          </h1>
+
+          <p class="text-lg text-[#5b4c4c] max-w-xl leading-relaxed">
+            Um espaço concebido para transformar estética em experiência.
+            Tratamentos personalizados, atmosfera sofisticada e resultados
+            discretamente extraordinários.
+          </p>
+
+          <div class="flex flex-wrap gap-5 pt-4">
+
+            <a href="#services"
+              class="luxury-btn bg-[#3C2F2F] text-white px-8 py-4 rounded-full tracking-[0.18em] uppercase text-sm hover:scale-[1.02] transition duration-500">
+              Descubra a Experiência
+            </a>
+
+            <a href="#reviews"
+              class="border border-[#3C2F2F]/20 px-8 py-4 rounded-full tracking-[0.18em] uppercase text-sm hover:border-[#D4AF37] hover:text-[#D4AF37] transition">
+              Feedbacks
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- Hero Visual -->
+        <div class="relative hidden lg:flex justify-center items-center">
+
+          <div class="absolute w-[420px] h-[520px] bg-[#D4AF37]/10 organic"></div>
+
+          <img
+            src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop"
+            class="w-[390px] h-[520px] object-cover organic shadow-2xl parallax"
+            style="--translateY:-10px"
+          />
+
+          <img
+            src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=900&auto=format&fit=crop"
+            class="absolute -bottom-14 -left-10 w-52 h-64 object-cover rounded-[40px] shadow-xl border-[10px] border-[#F9F6F2] parallax"
+            style="--translateY:18px"
+          />
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-28">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+      <div class="max-w-2xl mb-20">
+        <span class="uppercase tracking-[0.3em] text-xs text-[#D4AF37]">
+          Curadoria Exclusiva
+        </span>
+
+        <h2 class="text-5xl md:text-6xl mt-5 leading-tight">
+          Procedimentos desenhados para realçar a sua essência.
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
+
+        <!-- CARD -->
+        <div class="service-card group overflow-hidden rounded-[34px] bg-white/70 shadow-sm hover:shadow-2xl transition-all duration-700">
+          <div class="overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=1200&auto=format&fit=crop"
+              class="service-image h-80 w-full object-cover transition duration-700"
+            />
+          </div>
+
+          <div class="service-content p-8 transition duration-500">
+            <h3 class="text-3xl mb-4">Harmonização Facial</h3>
+            <p class="text-[#5c4e4e] leading-relaxed">
+              Contornos refinados e naturalidade absoluta com protocolos personalizados.
+            </p>
+          </div>
+        </div>
+
+        <!-- CARD -->
+        <div class="service-card group overflow-hidden rounded-[34px] bg-white/70 shadow-sm hover:shadow-2xl transition-all duration-700">
+          <div class="overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=1200&auto=format&fit=crop"
+              class="service-image h-80 w-full object-cover transition duration-700"
+            />
+          </div>
+
+          <div class="service-content p-8 transition duration-500">
+            <h3 class="text-3xl mb-4">Skin Luxury Care</h3>
+            <p class="text-[#5c4e4e] leading-relaxed">
+              Tratamentos avançados para luminosidade, textura e rejuvenescimento.
+            </p>
+          </div>
+        </div>
+
+        <!-- CARD -->
+        <div class="service-card group overflow-hidden rounded-[34px] bg-white/70 shadow-sm hover:shadow-2xl transition-all duration-700">
+          <div class="overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=1200&auto=format&fit=crop"
+              class="service-image h-80 w-full object-cover transition duration-700"
+            />
+          </div>
+
+          <div class="service-content p-8 transition duration-500">
+            <h3 class="text-3xl mb-4">Body Sculpting</h3>
+            <p class="text-[#5c4e4e] leading-relaxed">
+              Tecnologia de ponta para definição corporal sofisticada e elegante.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="experience-section min-h-[85vh] flex items-center">
+    <div class="max-w-5xl mx-auto px-6 text-center text-white">
+
+      <span class="uppercase tracking-[0.35em] text-sm text-[#f7df8a]">
+        The Experience
+      </span>
+
+      <h2 class="text-5xl md:text-7xl mt-8 leading-tight font-light">
+        Cada detalhe foi concebido para desacelerar o tempo.
+      </h2>
+
+      <p class="max-w-3xl mx-auto mt-10 text-lg leading-relaxed text-white/90">
+        Aromas sutis, arquitetura silenciosa e atendimento altamente personalizado.
+        Mais do que um procedimento, uma experiência privada de autocuidado e sofisticação.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="py-28 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10 mb-16">
+
+        <div class="max-w-2xl">
+          <span class="uppercase tracking-[0.3em] text-xs text-[#D4AF37]">
+            Google Reviews
+          </span>
+
+          <h2 class="text-5xl md:text-6xl mt-5">
+            O que nossas clientes sentem ao entrar na Maison.
+          </h2>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <i class="fa-brands fa-google text-2xl text-[#D4AF37]"></i>
+          <span class="tracking-[0.15em] uppercase text-sm">
+            Verificado pelo Google
+          </span>
+        </div>
+
+      </div>
+
+      <div class="swiper reviewSwiper">
+
+        <div class="swiper-wrapper">
+
+          <!-- REVIEW -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-[34px] p-10 shadow-sm border border-[#3C2F2F]/5 h-full">
+
+              <div class="flex items-center gap-4 mb-6">
+                <img
+                  src="https://randomuser.me/api/portraits/women/44.jpg"
+                  class="w-16 h-16 rounded-full object-cover"
+                />
+
+                <div>
+                  <h4 class="font-semibold text-lg">Marina Albuquerque</h4>
+
+                  <div class="flex gap-1 mt-1 text-[#D4AF37]">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+              </div>
+
+              <p class="leading-relaxed text-[#5c4e4e]">
+                “A experiência inteira transmite exclusividade. Tudo é extremamente elegante, do atendimento ao resultado final.”
+              </p>
+
+            </div>
+          </div>
+
+          <!-- REVIEW -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-[34px] p-10 shadow-sm border border-[#3C2F2F]/5 h-full">
+
+              <div class="flex items-center gap-4 mb-6">
+                <img
+                  src="https://randomuser.me/api/portraits/women/68.jpg"
+                  class="w-16 h-16 rounded-full object-cover"
+                />
+
+                <div>
+                  <h4 class="font-semibold text-lg">Camila Ferraz</h4>
+
+                  <div class="flex gap-1 mt-1 text-[#D4AF37]">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+              </div>
+
+              <p class="leading-relaxed text-[#5c4e4e]">
+                “Não parece uma clínica. Parece um hotel boutique dedicado ao autocuidado.”
+              </p>
+
+            </div>
+          </div>
+
+          <!-- REVIEW -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-[34px] p-10 shadow-sm border border-[#3C2F2F]/5 h-full">
+
+              <div class="flex items-center gap-4 mb-6">
+                <img
+                  src="https://randomuser.me/api/portraits/women/32.jpg"
+                  class="w-16 h-16 rounded-full object-cover"
+                />
+
+                <div>
+                  <h4 class="font-semibold text-lg">Juliana Prado</h4>
+
+                  <div class="flex gap-1 mt-1 text-[#D4AF37]">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+              </div>
+
+              <p class="leading-relaxed text-[#5c4e4e]">
+                “Os procedimentos valorizam a beleza natural de uma forma extremamente sofisticada.”
+              </p>
+
+            </div>
+          </div>
+
+        </div>
+
+        <div class="swiper-pagination mt-12"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="pt-24 pb-10 bg-[#efe8df]">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+      <div class="grid lg:grid-cols-4 gap-16 pb-16">
+
+        <!-- BRAND -->
+        <div>
+          <h2 class="text-4xl tracking-[0.28em]">
+            MAISON
+          </h2>
+
+          <p class="mt-6 leading-relaxed text-[#5b4c4c]">
+            Um destino de estética premium concebido para experiências discretas,
+            sofisticadas e memoráveis.
+          </p>
+        </div>
+
+        <!-- NAV -->
+        <div>
+          <h4 class="uppercase tracking-[0.18em] text-sm mb-6">
+            Navegação
+          </h4>
+
+          <div class="space-y-4 text-[#5b4c4c]">
+            <a href="#" class="block hover:text-[#D4AF37] transition">Início</a>
+            <a href="#services" class="block hover:text-[#D4AF37] transition">Serviços</a>
+            <a href="#experience" class="block hover:text-[#D4AF37] transition">Experiência</a>
+            <a href="#reviews" class="block hover:text-[#D4AF37] transition">Feedbacks</a>
+          </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div>
+          <h4 class="uppercase tracking-[0.18em] text-sm mb-6">
+            Contato
+          </h4>
+
+          <div class="space-y-5 text-[#5b4c4c]">
+
+            <a href="https://wa.me/5500000000000"
+              class="flex items-center gap-3 hover:text-[#25D366] transition">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>WhatsApp Concierge</span>
+            </a>
+
+            <a href="https://maps.google.com"
+              target="_blank"
+              class="flex items-center gap-3 hover:text-[#D4AF37] transition">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Brasília • Distrito Federal</span>
+            </a>
+
+            <div class="flex gap-4 pt-2 text-lg">
+              <a href="#" class="hover:text-[#D4AF37] transition">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+              <a href="#" class="hover:text-[#D4AF37] transition">
+                <i class="fa-brands fa-pinterest-p"></i>
+              </a>
+
+              <a href="#" class="hover:text-[#D4AF37] transition">
+                <i class="fa-brands fa-tiktok"></i>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- HOURS -->
+        <div>
+          <h4 class="uppercase tracking-[0.18em] text-sm mb-6">
+            Funcionamento
+          </h4>
+
+          <div class="overflow-hidden rounded-2xl border border-[#3C2F2F]/10">
+            <table class="w-full text-sm">
+              <tbody>
+
+                <tr class="border-b footer-line">
+                  <td class="p-4">Seg — Sex</td>
+                  <td class="p-4 text-right">09h • 20h</td>
+                </tr>
+
+                <tr class="border-b footer-line">
+                  <td class="p-4">Sábado</td>
+                  <td class="p-4 text-right">09h • 16h</td>
+                </tr>
+
+                <tr>
+                  <td class="p-4">Domingo</td>
+                  <td class="p-4 text-right">Fechado</td>
+                </tr>
+
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="pt-8 border-t footer-line flex flex-col md:flex-row items-center justify-between gap-5 text-sm text-[#7a6b6b]">
+
+        <p>
+          © 2026 Maison Élégance — Todos os direitos reservados.
+        </p>
+
+        <p class="tracking-[0.12em] uppercase">
+          Luxury Aesthetic Experience
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- Swiper -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script>
+    // Sticky Header
+    const header = document.getElementById('header');
+
+    window.addEventListener('scroll', () => {
+      if(window.scrollY > 40){
+        header.classList.add('nav-scrolled');
+      } else {
+        header.classList.remove('nav-scrolled');
+      }
+    });
+
+    // Swiper Reviews
+    const swiper = new Swiper(".reviewSwiper", {
+      slidesPerView: 1,
+      spaceBetween: 24,
+      loop:true,
+      speed:1000,
+
+      autoplay:{
+        delay:4000,
+        disableOnInteraction:false
+      },
+
+      pagination:{
+        el:".swiper-pagination",
+        clickable:true,
+      },
+
+      breakpoints:{
+        768:{
+          slidesPerView:2
+        },
+        1200:{
+          slidesPerView:3
+        }
+      }
+    });
+
+    // Simple Parallax
+    window.addEventListener("scroll", () => {
+      const scrolled = window.pageYOffset;
+      document.querySelectorAll(".parallax").forEach((el, index) => {
+        const speed = index % 2 === 0 ? 0.08 : -0.05;
+        el.style.transform = `translateY(${scrolled * speed}px)`;
+      });
+    });
+
+  </script>
+
+</body>
+</html>
